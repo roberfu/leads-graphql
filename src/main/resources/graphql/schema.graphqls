@@ -1,0 +1,31 @@
+type Mutation {
+    insertMeliLead(input: MeliInput!): LeadResponse
+    insertMetaLead(input: MetaInput!): LeadResponse
+}
+
+input MeliInput {
+    id: String!
+    name: String!
+}
+
+input MetaInput {
+    id: String!
+    firstName: String!
+    lastName: String!
+}
+
+type LeadResponse {
+    status: String!
+    data: LeadData!
+}
+
+type LeadData {
+    id: String!
+    fullName: String!
+}
+
+type Query {
+    _empty: String
+}
+
+
